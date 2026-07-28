@@ -4,22 +4,22 @@ cask "bm" do
 
   on_macos do
     on_intel do
-      sha256 "d4e152a523727444021c8988a4ec5577d3e111632659214de22271ed424145d8"
+      sha256 "870ed9192f45066c51c5c2d56c0cbd40e13e44d5ed8115c405348c764f3cb53b"
       url "https://github.com/bopeng95/bm/releases/download/v#{version}/bm_#{version}_darwin_amd64.tar.gz"
     end
     on_arm do
-      sha256 "521b95ce0e66b011abc5a408d265ddf1e7a9b0313e0948a6551697b2faef07b3"
+      sha256 "ace8cd28dd15f3045281cf105d465d446caebfbdb8c29f9988439c0dd207d2cf"
       url "https://github.com/bopeng95/bm/releases/download/v#{version}/bm_#{version}_darwin_arm64.tar.gz"
     end
   end
 
   on_linux do
     on_intel do
-      sha256 "6c93226edc43d439180f2bec34b4639bc7bb39bdb7486f49f8328f208a19bec6"
+      sha256 "7aa6df5935b640916a6eb7e63dee7d2ce529f3c13cfc69941fe1a13a13228c8a"
       url "https://github.com/bopeng95/bm/releases/download/v#{version}/bm_#{version}_linux_amd64.tar.gz"
     end
     on_arm do
-      sha256 "3b31a6a1b24a3e5695e95a54fb46301fe184f5abf549a82558e10c5d509a36de"
+      sha256 "440f27a6e55a84c3459edbcdd75c10dd81d189364ff61c1ae44ed3f5137ac1fd"
       url "https://github.com/bopeng95/bm/releases/download/v#{version}/bm_#{version}_linux_arm64.tar.gz"
     end
   end
